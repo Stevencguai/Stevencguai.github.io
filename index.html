@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>張鴻毅的個人履歷</title>
+  <!-- 引入 Tailwind CSS -->
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  
+    <!-- 加入 Tailwind CSS 深色模式設定 -->
+    <script>
+      tailwind.config = {
+        darkMode: 'class', // 啟用 class 策略的深色模式
+        theme: {
+          extend: {
+            // 您可以在這裡擴充您的主題 ，例如自訂顏色
+          }
+        }
+      }
+    </script>
+  
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  
+  
+</head>
+
+<body class="bg-white text-gray-800 transition-colors duration-300 dark:bg-gray-900 dark:text-gray-100">
+
+  <!-- 導覽列 -->
+<header class="fixed top-0 w-full bg-white dark:bg-gray-800 shadow z-50">
+  <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+    <!-- 左邊：名字 Logo -->
+    <h1 class="text-xl font-bold text-blue-700 dark:text-blue-300">張鴻毅</h1>
+
+    <!-- 中間：導覽連結 -->
+    <nav class="space-x-4 hidden md:block">
+      <a href="#about" class="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-white">About</a>
+      <a href="#projects" class="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-white">Projects</a>
+      <a href="#contact" class="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-white">Contact</a>
+    </nav>
+
+    <!-- 右邊：深色模式（之後可以做功能） -->
+    <button id="themeToggle" class="text-sm px-3 py-1 border rounded text-blue-600 border-blue-600 hover:bg-blue-100 dark:text-blue-200 dark:border-blue-200 dark:hover:bg-gray-700">
+      🌙 暗模式
+    </button>
+    
+  </div>
+</header>
+
+  <!-- 首頁區塊 -->
+<section id="home" class="min-h-screen flex flex-col justify-center items-center text-center bg-blue-50 dark:bg-gray-800 pt-24 px-4">
+  <img src="photo.jpg" alt="大頭貼" class="w-40 h-40 rounded-full shadow mb-6">
+  <h2 class="text-4xl md:text-5xl font-bold text-blue-700 dark:text-blue-300 mb-2">Hi, I'm 張鴻毅</h2>
+  <p class="text-lg text-gray-700 dark:text-gray-300 mb-6">我是一位熱愛設計與開發的前端工程師。</p>
+  <a href="#projects" class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 transition">看看我的作品</a>
+</section>
+
+  <!-- About 區塊 -->
+  <section id="about" class="py-16 bg-white text-gray-800 dark:bg-gray-900 dark:text-gray-100">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-blue-700 mb-8 text-center">About Me</h2>
+  
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Experience -->
+        <div>
+          <h3 class="text-xl font-semibold text-blue-600 mb-2">Experience</h3>
+          <p class="text-sm">2024 年 擔任行銷長 - 拿趣科技 公司</p>
+          <p class="text-sm">協助產品影片製作，使用 CapCut。</p>
+        </div>
+  
+        <!-- Education -->
+        <div>
+          <h3 class="text-xl font-semibold text-blue-600 mb-2">Education</h3>
+          <p class="text-sm">長庚大學 人工智慧學系</p>
+          <p class="text-sm">2023 - now</p>
+        </div>
+  
+        <!-- Skills -->
+        <div>
+          <h3 class="text-xl font-semibold text-blue-600 mb-2">Skills</h3>
+          <ul class="list-disc list-inside text-sm">
+            <li>HTML / CSS / JavaScript</li>
+            <li>攝影 / 剪輯 / 行銷</li>
+            <li>Git / GitHub</li>
+          </ul>
+        </div>
+  
+        <!-- Expertise -->
+        <div>
+          <h3 class="text-xl font-semibold text-blue-600 mb-2">Expertise</h3>
+          <p class="text-sm">響應式設計、單頁應用（SPA）、REST API 串接</p>
+        </div>
+  
+      </div>
+    </div>
+  </section>
+  <!-- Projects 區塊 -->
+  <section id="projects" class="py-16 bg-blue-50 text-gray-800 dark:bg-gray-800 dark:text-gray-100 transition-colors duration-300">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-blue-700 mb-8 text-center">My Projects</h2>
+  
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Project 卡片 1 -->
+        <div class="bg-white dark:bg-gray-800 rounded-xl shadow-md p-4 flex flex-col">
+          <img src="project1.jpg" alt="Project 1" class="rounded-md mb-4">
+          <h3 class="text-xl font-semibold text-blue-600 mb-2">Todo App</h3>
+          <p class="text-sm mb-4">一個待辦清單應用，使用 React 製作，支援新增、刪除與儲存功能。</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="text-xs bg-blue-100 text-blue-700 px-2 py-1 rounded">React</span>
+            <span class="text-xs bg-blue-100 text-blue-700 px-2 py-1 rounded">Tailwind</span>
+          </div>
+          <div class="mt-auto flex gap-4">
+            <a href="https://github.com/yourname/todo-app" class="text-blue-600 hover:underline text-sm">GitHub</a>
+            <a href="https://your-demo-link.com" class="text-blue-600 hover:underline text-sm">Demo</a>
+          </div>
+        </div>
+  
+        <!-- Project 卡片 2 -->
+        <div class="bg-white dark:bg-gray-800 rounded-xl shadow-md p-4 flex flex-col">
+          <img src="project2.jpg" alt="Project 2" class="rounded-md mb-4">
+          <h3 class="text-xl font-semibold text-blue-600 mb-2">天氣查詢網站</h3>
+          <p class="text-sm mb-4">用 API 查詢天氣，呈現城市目前天氣、溫度與圖示。</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="text-xs bg-blue-100 text-blue-700 px-2 py-1 rounded">JavaScript</span>
+            <span class="text-xs bg-blue-100 text-blue-700 px-2 py-1 rounded">API</span>
+          </div>
+          <div class="mt-auto flex gap-4">
+            <a href="https://github.com/yourname/weather-app" class="text-blue-600 hover:underline text-sm">GitHub</a>
+            <a href="https://your-demo-link.com" class="text-blue-600 hover:underline text-sm">Demo</a>
+          </div>
+        </div>
+  
+        <!-- 更多卡片你可以複製貼上 -->
+  
+      </div>
+    </div>
+  </section>
+  <!-- Contact 區塊 -->
+  <section id="contact" class="py-16 bg-white text-gray-800 dark:bg-gray-900 dark:text-gray-100">
+    <div class="max-w-3xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold text-blue-700 mb-8">Contact</h2>
+      
+      <p class="mb-6 text-sm">歡迎聯絡我，一起合作或交流！</p>
+  
+      <div class="flex flex-col sm:flex-row justify-center gap-6 text-sm">
+  
+        <!-- Email -->
+        <a href="mailto:stevencguai007@gmail.com" class="flex items-center gap-2 text-blue-600 hover:underline">
+          📧 mailto:stevencguai007@gmail.com
+        </a>        
+        <!-- Instagram -->
+        <a href="https://instagram.com/ye__0702" target="_blank" class="flex items-center gap-2 text-blue-600 hover:underline">
+          📷 @ye__0702
+        </a>
+  
+        <!-- GitHub -->
+        <a href="https://github.com/Stevencguai" target="_blank" class="flex items-center gap-2 text-blue-600 hover:underline">
+          💻 github.com/Stevencguai
+        </a>
+  
+      </div>
+    </div>
+  </section>
+  
+ <!-- 切換深色模式 -->
+ <script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const toggleBtn = document.getElementById('themeToggle');
+    const htmlElement = document.documentElement;
+
+    // 1. 初始化：讀取 localStorage，設定初始主題
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme === 'dark') {
+      htmlElement.classList.add('dark');
+      toggleBtn.textContent = '☀️ 亮模式';
+    } else {
+      htmlElement.classList.remove('dark');
+      toggleBtn.textContent = '🌙 暗模式';
+    }
+
+    // 2. 當使用者按下按鈕：切換主題並更新 localStorage
+    toggleBtn.addEventListener('click', () => {
+      const isDark = htmlElement.classList.toggle('dark');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+      toggleBtn.textContent = isDark ? '☀️ 亮模式' : '🌙 暗模式';
+    });
+  });
+</script>
+
+
+
+  
+
+</body>
+</html>
